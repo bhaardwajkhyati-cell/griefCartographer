@@ -61,7 +61,7 @@ export default function About() {
             I'm Khyati Bhaardwaj, a B.Tech Computer Science student at CGC University, Mohali,
             building this independently out of interest in how design can hold something as
             difficult as grief without needing words. It is an HCI research project, grounded in
-            five academic papers on reflective and slow technology and informed by a small pilot
+            academic papers on reflective and slow technology and informed by a small pilot
             study with university students.
           </p>
         </div>
