@@ -13,10 +13,11 @@ It asks one question: what happens to personal expression when a platform remove
 
 # Access
 Sign up: it is for the participants and as they had to answert the pre-questionnaire. 
+
 Reviewer mode: It is being made for people to access without login or having to answer any questionnaire
 
 ## Study materials
-the quetionnaire included below mentioned questiones.
+The questionnaire included the below-mentioned questions.
 
 1. What is your age group?
 2. What is your area of profession / field of study?
